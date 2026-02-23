@@ -1,0 +1,227 @@
+[
+  // JetBrains-style Search
+  {
+    "key": "shift+cmd+f",
+    "command": "workbench.view.search",
+    "when": "workbench.view.search.active && neverMatch =~ /doesNotMatch/"
+  },
+  {
+    "key": "cmd+shift+f",
+    "command": "workbench.action.findInFiles"
+  },
+  {
+    "key": "cmd+f",
+    "command": "actions.find"
+  },
+  {
+    "key": "f3",
+    "command": "editor.action.nextMatchFindAction"
+  },
+  {
+    "key": "shift+f3",
+    "command": "editor.action.previousMatchFindAction"
+  },
+  {
+    "key": "cmd+r",
+    "command": "editor.action.startFindReplaceAction"
+  },
+  {
+    "key": "cmd+shift+r",
+    "command": "workbench.action.replaceInFiles"
+  },
+
+  // Navigation
+  {
+    "key": "cmd+e",
+    "command": "workbench.action.quickOpen"
+  },
+  {
+    "key": "cmd+shift+e",
+    "command": "workbench.view.explorer"
+  },
+  {
+    "key": "cmd+n",
+    "command": "workbench.action.files.newUntitledFile"
+  },
+  {
+    "key": "cmd+o",
+    "command": "workbench.action.files.openFile"
+  },
+  {
+    "key": "cmd+shift+o",
+    "command": "workbench.action.files.openFolder"
+  },
+  {
+    "key": "cmd+s",
+    "command": "workbench.action.files.save"
+  },
+  {
+    "key": "cmd+shift+s",
+    "command": "workbench.action.files.saveAs"
+  },
+  {
+    "key": "cmd+w",
+    "command": "workbench.action.closeActiveEditor"
+  },
+  {
+    "key": "cmd+shift+w",
+    "command": "workbench.action.closeWindow"
+  },
+
+  // Editor Navigation
+  {
+    "key": "cmd+f12",
+    "command": "editor.action.goToDeclaration"
+  },
+  {
+    "key": "f12",
+    "command": "editor.action.goToDeclaration"
+  },
+  {
+    "key": "shift+f12",
+    "command": "editor.action.goToReferences"
+  },
+  {
+    "key": "alt+f12",
+    "command": "editor.action.referenceSearch.trigger"
+  },
+  {
+    "key": "cmd+shift+f12",
+    "command": "editor.action.peekDefinition"
+  },
+  {
+    "key": "cmd+alt+right",
+    "command": "workbench.action.navigateForward"
+  },
+  {
+    "key": "cmd+alt+left",
+    "command": "workbench.action.navigateBack"
+  },
+
+  // Code Actions
+  {
+    "key": "alt+enter",
+    "command": "quickfix.show"
+  },
+  {
+    "key": "cmd+alt+l",
+    "command": "editor.action.formatDocument"
+  },
+  {
+    "key": "cmd+/",
+    "command": "editor.action.commentLine"
+  },
+  {
+    "key": "cmd+d",
+    "command": "editor.action.addSelectionToNextFindMatch"
+  },
+  {
+    "key": "cmd+shift+up",
+    "command": "editor.action.moveLinesUpAction"
+  },
+  {
+    "key": "cmd+shift+down",
+    "command": "editor.action.moveLinesDownAction"
+  },
+  {
+    "key": "cmd+alt+up",
+    "command": "editor.action.copyLinesUpAction"
+  },
+  {
+    "key": "cmd+alt+down",
+    "command": "editor.action.copyLinesDownAction"
+  },
+  {
+    "key": "cmd+y",
+    "command": "editor.action.deleteLines"
+  },
+  // Refactoring
+  {
+    "key": "shift+f6",
+    "command": "editor.action.rename"
+  },
+  {
+    "key": "cmd+alt+m",
+    "command": "editor.action.extractMethod"
+  },
+  {
+    "key": "cmd+alt+v",
+    "command": "editor.action.extractVariable"
+  },
+
+  // Run/Debug
+  {
+    "key": "shift+f10",
+    "command": "workbench.action.tasks.runTask"
+  },
+  {
+    "key": "shift+f9",
+    "command": "workbench.action.debug.start"
+  },
+  {
+    "key": "f8",
+    "command": "editor.action.marker.next"
+  },
+  {
+    "key": "shift+f8",
+    "command": "editor.action.marker.prev"
+  },
+
+  // Windows/Tabs
+  {
+    "key": "cmd+t",
+    "command": "workbench.action.showAllSymbols"
+  },
+  {
+    "key": "cmd+shift+t",
+    "command": "workbench.action.reopenClosedEditor"
+  },
+  {
+    "key": "cmd+f4",
+    "command": "workbench.action.closeActiveEditor"
+  },
+  {
+    "key": "cmd+shift+f4",
+    "command": "workbench.action.closeAllEditors"
+  },
+
+  // Bookmarks
+  {
+    "key": "f11",
+    "command": "editor.action.debugEditorGoto"
+  },
+  {
+    "key": "cmd+f11",
+    "command": "editor.action.breakpointInsert"
+  },
+
+  // Code Completion
+  {
+    "key": "cmd+space",
+    "command": "editor.action.triggerSuggest"
+  },
+  {
+    "key": "cmd+shift+space",
+    "command": "editor.action.triggerParameterHints"
+  },
+
+  // Recent Files
+  {
+    "key": "cmd+shift+e",
+    "command": "workbench.view.explorer"
+  },
+  {
+    "key": "cmd+e",
+    "command": "workbench.action.openRecent"
+  },
+
+  // Structure/Outline
+  {
+    "key": "cmd+f12",
+    "command": "workbench.action.gotoSymbol"
+  },
+  {
+    "key": "cmd+shift+o",
+    "command": "workbench.action.focusSideBar"
+  }
+]

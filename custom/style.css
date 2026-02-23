@@ -1,0 +1,142 @@
+/* ------------ Command Palette (JetBrains Style) ------------ */
+.quick-input-titlebar {
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+}
+
+.quick-input-widget {
+  background-color: var(--vscode-quickInput-background) !important;
+  border-radius: 4px !important;
+  min-height: 58px !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.6) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.quick-input-widget.show-file-icons {
+  top: 20% !important;
+  padding-bottom: 6px;
+}
+
+.quick-input-list {
+  padding: 0 4px;
+  margin-top: 0;
+}
+
+.quick-input-list [class^="monaco-list list_id"] .monaco-list-rows {
+  background: var(--vscode-quickInput-background) !important;
+}
+
+.quick-input-list
+  .monaco-list:not(.drop-target):not(.dragging)
+  .monaco-list-row:hover:not(.selected):not(.focused) {
+  background-color: var(--vscode-quickInputList-focusBackground) !important;
+  border-radius: 0;
+  transition: all 0.1s ease;
+}
+
+.quick-input-list [class^="monaco-list list_id"] .monaco-list-row.focused {
+  background-color: var(--vscode-quickInputList-focusBackground) !important;
+  border-radius: 0;
+}
+
+.quick-input-list .quick-input-list-entry {
+  padding: 0 4px;
+  border-top-color: var(--vscode-quickInputList-focusBackground) !important;
+}
+
+.monaco-workbench .synthetic-focus {
+  outline: var(--vscode-quickInput-background) !important;
+}
+
+.quick-input-and-message .monaco-inputbox > .ibwrapper {
+  background: var(--vscode-quickInput-background) !important;
+  border-color: var(--vscode-quickInput-background) !important;
+  border-width: 0 !important;
+  width: calc(100% - 6px);
+  padding: 4px;
+}
+
+.quick-input-widget.show-checkboxes .quick-input-box,
+.quick-input-widget.show-checkboxes .quick-input-message {
+  margin-left: 0 !important;
+}
+
+.quick-input-and-message .monaco-inputbox.idle {
+  border-color: var(--vscode-quickInput-background) !important;
+  background-color: var(--vscode-quickInput-background) !important;
+}
+
+.quick-input-and-message .monaco-inputbox > .ibwrapper > .input {
+  border-radius: 4px !important;
+  padding: 8px 12px;
+  background-color: var(--vscode-quickInput-background) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  margin-top: -4px;
+  transition: border-color 0.15s ease;
+}
+
+.quick-input-and-message .monaco-inputbox > .ibwrapper > .input:focus {
+  border-color: var(--vscode-focusBorder);
+}
+
+.quick-input-list .monaco-list-row {
+  border-radius: 0;
+  margin: 0;
+}
+
+.quick-input-list .quick-input-list-entry-action-bar .action-label.codicon {
+  margin-right: 0;
+}
+
+.quick-input-action {
+  display: flex;
+  align-items: center;
+  margin-left: 4px;
+}
+
+.quick-input-count {
+  right: 16px;
+}
+
+/* ------------ Editor Screen (JetBrains Style) ------------ */
+.monaco-editor .peekview-widget .head .peekview-title {
+  flex: 5 !important;
+}
+
+/* Tabs */
+.tabs-container .tab {
+  border-right: 1px solid rgba(255, 255, 255, 0.05) !important;
+  border-radius: 0 !important;
+}
+
+.tabs-container .tab.active {
+  border-bottom: 2px solid var(--vscode-focusBorder) !important;
+}
+
+/* Sidebar */
+.monaco-workbench .part.sidebar {
+  border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Line numbers - subtle animation */
+.line-numbers {
+  transform: scale(1);
+  transition: transform 0.15s ease;
+}
+
+.line-numbers.active-line-number {
+  transform: scale(1.1);
+  font-weight: 500;
+}
+
+#bg-blur {
+  position: absolute;
+  z-index: 10;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(4px);
+  transition: opacity 0.15s ease;
+}
